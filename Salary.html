@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Salary - Skanda Plastics</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo.jpg" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Nunito:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.snow.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.bubble.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/simple-datatables/style.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="header fixed-top d-flex align-items-center">
+
+    <div class="d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center">
+        <img src="assets/img/logo.jpg" alt="">
+        <span class="d-none d-lg-block">Skanda Plastics</span>
+      </a>
+      <i class="bi bi-list toggle-sidebar-btn"></i>
+    </div><!-- End Logo -->
+
+    <div class="search-bar">
+      <form class="search-form d-flex align-items-center" method="POST" action="#">
+        <input type="text" name="query" placeholder="Search" title="Enter search keyword">
+        <button type="submit" title="Search"><i class="bi bi-search"></i></button>
+      </form>
+    </div><!-- End Search Bar -->
+
+    <nav class="header-nav ms-auto">
+      <ul class="d-flex align-items-center">
+
+        <li class="nav-item d-block d-lg-none">
+          <a class="nav-link nav-icon search-bar-toggle " href="#">
+            <i class="bi bi-search"></i>
+          </a>
+        </li><!-- End Search Icon-->
+
+        <li class="nav-item dropdown">
+
+          <a class="nav-link nav-icon" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-bell"></i>
+            <span class="badge bg-primary badge-number">4</span>
+          </a><!-- End Notification Icon -->
+
+          <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow notifications">
+            <li class="dropdown-header">
+              You have 4 new notifications
+              <a href="#"><span class="badge rounded-pill bg-primary p-2 ms-2">View all</span></a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="notification-item">
+              <i class="bi bi-exclamation-circle text-warning"></i>
+              <div>
+                <h4>Lorem Ipsum</h4>
+                <p>Quae dolorem earum veritatis oditseno</p>
+                <p>30 min. ago</p>
+              </div>
+            </li>
+
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="notification-item">
+              <i class="bi bi-x-circle text-danger"></i>
+              <div>
+                <h4>Atque rerum nesciunt</h4>
+                <p>Quae dolorem earum veritatis oditseno</p>
+                <p>1 hr. ago</p>
+              </div>
+            </li>
+
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="notification-item">
+              <i class="bi bi-check-circle text-success"></i>
+              <div>
+                <h4>Sit rerum fuga</h4>
+                <p>Quae dolorem earum veritatis oditseno</p>
+                <p>2 hrs. ago</p>
+              </div>
+            </li>
+
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="notification-item">
+              <i class="bi bi-info-circle text-primary"></i>
+              <div>
+                <h4>Dicta reprehenderit</h4>
+                <p>Quae dolorem earum veritatis oditseno</p>
+                <p>4 hrs. ago</p>
+              </div>
+            </li>
+
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+            <li class="dropdown-footer">
+              <a href="#">Show all notifications</a>
+            </li>
+
+          </ul><!-- End Notification Dropdown Items -->
+
+        </li><!-- End Notification Nav -->
+
+        <li class="nav-item dropdown">
+
+          <a class="nav-link nav-icon" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-chat-left-text"></i>
+            <span class="badge bg-success badge-number">3</span>
+          </a><!-- End Messages Icon -->
+
+          <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow messages">
+            <li class="dropdown-header">
+              You have 3 new messages
+              <a href="#"><span class="badge rounded-pill bg-primary p-2 ms-2">View all</span></a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="message-item">
+              <a href="#">
+                <img src="assets/img/messages-1.jpg" alt="" class="rounded-circle">
+                <div>
+                  <h4>Maria Hudson</h4>
+                  <p>Velit asperiores et ducimus soluta repudiandae labore officia est ut...</p>
+                  <p>4 hrs. ago</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="message-item">
+              <a href="#">
+                <img src="assets/img/messages-2.jpg" alt="" class="rounded-circle">
+                <div>
+                  <h4>Anna Nelson</h4>
+                  <p>Velit asperiores et ducimus soluta repudiandae labore officia est ut...</p>
+                  <p>6 hrs. ago</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="message-item">
+              <a href="#">
+                <img src="assets/img/messages-3.jpg" alt="" class="rounded-circle">
+                <div>
+                  <h4>David Muldon</h4>
+                  <p>Velit asperiores et ducimus soluta repudiandae labore officia est ut...</p>
+                  <p>8 hrs. ago</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="dropdown-footer">
+              <a href="#">Show all messages</a>
+            </li>
+
+          </ul><!-- End Messages Dropdown Items -->
+
+        </li><!-- End Messages Nav -->
+
+        <li class="nav-item dropdown pe-3">
+
+          <a class="nav-link nav-profile d-flex align-items-center pe-0" href="#" data-bs-toggle="dropdown">
+            <img src="assets/img/avatar.jpg" alt="Profile" class="rounded-circle">
+            <span class="d-none d-md-block dropdown-toggle ps-2">K. Anderson</span>
+          </a><!-- End Profile Iamge Icon -->
+
+          <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow profile">
+            <li class="dropdown-header">
+              <h6>Kevin Anderson</h6>
+              <span>Web Designer</span>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li>
+              <a class="dropdown-item d-flex align-items-center" href="users-profile.html">
+                <i class="bi bi-person"></i>
+                <span>My Profile</span>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li>
+              <a class="dropdown-item d-flex align-items-center" href="users-profile.html">
+                <i class="bi bi-gear"></i>
+                <span>Account Settings</span>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li>
+              <a class="dropdown-item d-flex align-items-center" href="pages-faq.html">
+                <i class="bi bi-question-circle"></i>
+                <span>Need Help?</span>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li>
+              <a class="dropdown-item d-flex align-items-center" href="pages-login.html">
+                <i class="bi bi-box-arrow-right"></i>
+                <span>Sign Out</span>
+              </a>
+            </li>
+
+          </ul><!-- End Profile Dropdown Items -->
+        </li><!-- End Profile Nav -->
+
+      </ul>
+    </nav><!-- End Icons Navigation -->
+
+  </header><!-- End Header -->
+
+  <!-- ======= Sidebar ======= -->
+  <aside id="sidebar" class="sidebar">
+
+    <ul class="sidebar-nav" id="sidebar-nav">
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="index.html">
+          <i class="bi bi-grid"></i>
+          <span>Dashboard</span>
+        </a>
+      </li><!-- End Dashboard Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="inventory.php">
+          <i class="bi bi-box"></i>
+          <span>Inventory</span>
+        </a>
+      </li><!-- End Inventory Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="production.php">
+          <i class="bi bi-gear"></i>
+          <span>Production</span>
+        </a>
+      </li><!-- End Production Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="production_track.php">
+          <i class="bi bi-speedometer2"></i>
+          <span>Production Track</span>
+        </a>
+      </li><!-- End Production Track Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="stock.php">
+          <i class="bi bi-box-seam"></i>
+          <span>Stocks</span>
+        </a>
+      </li><!-- End Stock Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="purchase.html">
+          <i class="bi bi-cart4"></i>
+          <span>Purchase</span>
+        </a>
+      </li><!-- End Purchase Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link" href="Salary.html">
+          <i class="bi bi-currency-rupee"></i>
+          <span>Salary</span>
+        </a>
+      </li><!-- End Salary Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Employees.html">
+          <i class="bi bi-people"></i>
+          <span>Employees</span>
+        </a>
+      </li><!-- End Employees Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="PreOrder.html">
+          <i class="bi bi-cart-plus"></i>
+          <span>Orders</span>
+        </a>
+      </li><!-- End PreOrders Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Delivery.html">
+          <i class="bi bi-truck"></i>
+          <span>Delivery</span>
+        </a>
+      </li><!-- End Delivery Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Invoice.html">
+          <i class="bi bi-receipt"></i>
+          <span>Invoice</span>
+        </a>
+      </li><!-- End Invoice Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Credit.html">
+          <i class="bi bi-credit-card"></i>
+          <span>Credit</span>
+        </a>
+      </li><!-- End Credit Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Debit.html">
+          <i class="bi bi-cash-coin"></i>
+          <span>Debit</span>
+        </a>
+      </li><!-- End Debit Nav -->
+
+      <li class="nav-item ">
+        <a class="nav-link collapsed" href="accounts.html">
+          <i class="bi bi-wallet2"></i>
+          <span>Accounts</span>
+        </a>
+      </li><!-- End Accounts Nav -->
+
+      <li class="nav-item ">
+        <a class="nav-link collapsed" href="reports.html">
+          <i class="bi bi-journal-text"></i>
+          <span>Reports</span>
+        </a>
+      </li><!-- End Reports Nav -->
+    </ul>
+
+  </aside><!-- End Sidebar-->
+
+
+  <main id="main" class="main">
+
+    <div class="pagetitle">
+      <h1>Salary Payment</h1>
+      <nav>
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active">Salary</li>
+        </ol>
+      </nav>
+    </div><!-- End Page Title -->
+
+    <section class="section">
+      <div class="container">
+        <div class="card mb-4">
+          <div class="card-body">
+            <h5 class="card-title ">Salary Payment Form</h5>
+            <form id="salaryForm">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="date" class="form-label">Date</label>
+                  <input type="date" class="form-control" id="date" name="date" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="employeeId" class="form-label">Employee ID</label>
+                  <input type="text" class="form-control" id="employeeId" name="employeeId" placeholder="Enter Employee ID" required>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="employeeName" class="form-label">Employee Name</label>
+                  <input type="text" class="form-control" id="employeeName" name="employeeName" placeholder="Enter Employee Name" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="designation" class="form-label">Designation</label>
+                  <input type="text" class="form-control" id="designation" name="designation" placeholder="Enter Designation" required>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="salaryMonth" class="form-label">Salary Month</label>
+                  <input type="month" class="form-control" id="salaryMonth" name="salaryMonth" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="basicSalary" class="form-label">Basic Salary</label>
+                  <input type="number" class="form-control" id="basicSalary" name="basicSalary" placeholder="Enter Basic Salary" required>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="allowances" class="form-label">Allowances</label>
+                  <input type="number" class="form-control" id="allowances" name="allowances" placeholder="Enter Allowances" value="0">
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="deductions" class="form-label">Deductions</label>
+                  <input type="number" class="form-control" id="deductions" name="deductions" placeholder="Enter Deductions" value="0">
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="netSalary" class="form-label">Net Salary</label>
+                  <input type="number" class="form-control" id="netSalary" name="netSalary" readonly>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="paymentMode" class="form-label">Payment Mode</label>
+                  <select class="form-select" id="paymentMode" name="paymentMode" required>
+                    <option value="" disabled selected>Select Payment Mode</option>
+                    <option value="Cash">Cash</option>
+                    <option value="Bank Transfer">Bank Transfer</option>
+                    <option value="Cheque">Cheque</option>
+                  </select>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3 d-none" id="transactionIdField">
+                  <label for="transactionId" class="form-label">Transaction ID</label>
+                  <input type="text" class="form-control" id="transactionId" name="transactionId" placeholder="Enter Transaction ID">
+                </div>
+                <div class="col-md-6 mb-3 d-none" id="chequeNumberField">
+                  <label for="chequeNumber" class="form-label">Cheque Number</label>
+                  <input type="text" class="form-control" id="chequeNumber" name="chequeNumber" placeholder="Enter Cheque Number">
+                </div>
+              </div>
+              <br>
+              <div class="row">
+                <div class="col-md-12 text-center">
+                  <button type="submit" class="btn btn-primary">Pay Salary</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Add this after the salary form card, before the end of the container -->
+        <div class="card mt-4">
+          <div class="card-body">
+            <h5 class="card-title">Salary Payment Records</h5>
+            <div class="table-responsive">
+              <table class="table table-bordered table-striped">
+                <thead class="table-dark">
+                  <tr>
+                    <th>Date</th>
+                    <th>Employee ID</th>
+                    <th>Employee Name</th>
+                    <th>Designation</th>
+                    <th>Salary Month</th>
+                    <th>Basic Salary</th>
+                    <th>Allowances</th>
+                    <th>Deductions</th>
+                    <th>Net Salary</th>
+                    <th>Payment Mode</th>
+                    <th>Transaction/Cheque No</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>2025-05-31</td>
+                    <td>EMP001</td>
+                    <td>Rajesh Patel</td>
+                    <td>Manager</td>
+                    <td>2025-05</td>
+                    <td>₹30,000</td>
+                    <td>₹2,000</td>
+                    <td>₹1,000</td>
+                    <td>₹31,000</td>
+                    <td>Bank Transfer</td>
+                    <td>TXN123456</td>
+                  </tr>
+                  <tr>
+                    <td>2025-05-31</td>
+                    <td>EMP002</td>
+                    <td>Sonal Mehta</td>
+                    <td>Accountant</td>
+                    <td>2025-05</td>
+                    <td>₹22,000</td>
+                    <td>₹1,500</td>
+                    <td>₹500</td>
+                    <td>₹23,000</td>
+                    <td>Cheque</td>
+                    <td>CHQ987654</td>
+                  </tr>
+                  <tr>
+                    <td>2025-05-31</td>
+                    <td>EMP003</td>
+                    <td>Vikas Sharma</td>
+                    <td>Operator</td>
+                    <td>2025-05</td>
+                    <td>₹15,000</td>
+                    <td>₹1,000</td>
+                    <td>₹300</td>
+                    <td>₹15,700</td>
+                    <td>Cash</td>
+                    <td>-</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main><!-- End #main -->
+  <!-- ======= Footer ======= -->
+  <footer id="footer" class="footer">
+    <div class="copyright">
+      &copy; Copyright <strong><span>Skanda Plastics</span></strong>. All Rights Reserved
+    </div>
+    <div class="credits">
+      Designed by <a href="https://kakunjesoftware.com/">Kakunje Software Pvt Ltd </a>
+    </div>
+  </footer><!-- End Footer -->
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/chart.js/chart.umd.js"></script>
+  <script src="assets/vendor/echarts/echarts.min.js"></script>
+  <script src="assets/vendor/quill/quill.js"></script>
+  <script src="assets/vendor/simple-datatables/simple-datatables.js"></script>
+  <script src="assets/vendor/tinymce/tinymce.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+  // Calculate Net Salary dynamically
+  function calculateNetSalary() {
+    const basic = parseFloat(document.getElementById('basicSalary').value) || 0;
+    const allowances = parseFloat(document.getElementById('allowances').value) || 0;
+    const deductions = parseFloat(document.getElementById('deductions').value) || 0;
+    document.getElementById('netSalary').value = (basic + allowances - deductions).toFixed(2);
+  }
+  document.getElementById('basicSalary').addEventListener('input', calculateNetSalary);
+  document.getElementById('allowances').addEventListener('input', calculateNetSalary);
+  document.getElementById('deductions').addEventListener('input', calculateNetSalary);
+
+  // Show/hide Transaction ID or Cheque Number based on Payment Mode
+  document.getElementById('paymentMode').addEventListener('change', function () {
+    const transactionIdField = document.getElementById('transactionIdField');
+    const chequeNumberField = document.getElementById('chequeNumberField');
+    if (this.value === 'Bank Transfer') {
+      transactionIdField.classList.remove('d-none');
+      chequeNumberField.classList.add('d-none');
+    } else if (this.value === 'Cheque') {
+      chequeNumberField.classList.remove('d-none');
+      transactionIdField.classList.add('d-none');
+    } else {
+      transactionIdField.classList.add('d-none');
+      chequeNumberField.classList.add('d-none');
+    }
+  });
+
+  // Optional: Show a confirmation alert on submit
+  document.getElementById('salaryForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Salary paid successfully!');
+    // You can add AJAX or further processing here
+    this.reset();
+    document.getElementById('transactionIdField').classList.add('d-none');
+    document.getElementById('chequeNumberField').classList.add('d-none');
+    document.getElementById('netSalary').value = '';
+  });
+</script>
+
+</body>
+
+</html>

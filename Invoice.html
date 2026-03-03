@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Invoice</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo.jpg" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Nunito:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.snow.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.bubble.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/simple-datatables/style.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: NiceAdmin
+  * Template URL: https://bootstrapmade.com/nice-admin-bootstrap-admin-html-template/
+  * Updated: Apr 20 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="header fixed-top d-flex align-items-center">
+
+    <div class="d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center">
+        <img src="assets/img/logo.jpg" alt="">
+        <span class="d-none d-lg-block">Skanda Plastics</span>
+      </a>
+      <i class="bi bi-list toggle-sidebar-btn"></i>
+    </div><!-- End Logo -->
+
+    <div class="search-bar">
+      <form class="search-form d-flex align-items-center" method="POST" action="#">
+        <input type="text" name="query" placeholder="Search" title="Enter search keyword">
+        <button type="submit" title="Search"><i class="bi bi-search"></i></button>
+      </form>
+    </div><!-- End Search Bar -->
+
+    <nav class="header-nav ms-auto">
+      <ul class="d-flex align-items-center">
+
+        <li class="nav-item d-block d-lg-none">
+          <a class="nav-link nav-icon search-bar-toggle " href="#">
+            <i class="bi bi-search"></i>
+          </a>
+        </li><!-- End Search Icon-->
+
+        <li class="nav-item dropdown">
+
+          <a class="nav-link nav-icon" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-bell"></i>
+            <span class="badge bg-primary badge-number">4</span>
+          </a><!-- End Notification Icon -->
+
+          <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow notifications">
+            <li class="dropdown-header">
+              You have 4 new notifications
+              <a href="#"><span class="badge rounded-pill bg-primary p-2 ms-2">View all</span></a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="notification-item">
+              <i class="bi bi-exclamation-circle text-warning"></i>
+              <div>
+                <h4>Lorem Ipsum</h4>
+                <p>Quae dolorem earum veritatis oditseno</p>
+                <p>30 min. ago</p>
+              </div>
+            </li>
+
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="notification-item">
+              <i class="bi bi-x-circle text-danger"></i>
+              <div>
+                <h4>Atque rerum nesciunt</h4>
+                <p>Quae dolorem earum veritatis oditseno</p>
+                <p>1 hr. ago</p>
+              </div>
+            </li>
+
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="notification-item">
+              <i class="bi bi-check-circle text-success"></i>
+              <div>
+                <h4>Sit rerum fuga</h4>
+                <p>Quae dolorem earum veritatis oditseno</p>
+                <p>2 hrs. ago</p>
+              </div>
+            </li>
+
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="notification-item">
+              <i class="bi bi-info-circle text-primary"></i>
+              <div>
+                <h4>Dicta reprehenderit</h4>
+                <p>Quae dolorem earum veritatis oditseno</p>
+                <p>4 hrs. ago</p>
+              </div>
+            </li>
+
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+            <li class="dropdown-footer">
+              <a href="#">Show all notifications</a>
+            </li>
+
+          </ul><!-- End Notification Dropdown Items -->
+
+        </li><!-- End Notification Nav -->
+
+        <li class="nav-item dropdown">
+
+          <a class="nav-link nav-icon" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-chat-left-text"></i>
+            <span class="badge bg-success badge-number">3</span>
+          </a><!-- End Messages Icon -->
+
+          <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow messages">
+            <li class="dropdown-header">
+              You have 3 new messages
+              <a href="#"><span class="badge rounded-pill bg-primary p-2 ms-2">View all</span></a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="message-item">
+              <a href="#">
+                <img src="assets/img/messages-1.jpg" alt="" class="rounded-circle">
+                <div>
+                  <h4>Maria Hudson</h4>
+                  <p>Velit asperiores et ducimus soluta repudiandae labore officia est ut...</p>
+                  <p>4 hrs. ago</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="message-item">
+              <a href="#">
+                <img src="assets/img/messages-2.jpg" alt="" class="rounded-circle">
+                <div>
+                  <h4>Anna Nelson</h4>
+                  <p>Velit asperiores et ducimus soluta repudiandae labore officia est ut...</p>
+                  <p>6 hrs. ago</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="message-item">
+              <a href="#">
+                <img src="assets/img/messages-3.jpg" alt="" class="rounded-circle">
+                <div>
+                  <h4>David Muldon</h4>
+                  <p>Velit asperiores et ducimus soluta repudiandae labore officia est ut...</p>
+                  <p>8 hrs. ago</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li class="dropdown-footer">
+              <a href="#">Show all messages</a>
+            </li>
+
+          </ul><!-- End Messages Dropdown Items -->
+
+        </li><!-- End Messages Nav -->
+
+        <li class="nav-item dropdown pe-3">
+
+          <a class="nav-link nav-profile d-flex align-items-center pe-0" href="#" data-bs-toggle="dropdown">
+            <img src="assets/img/avatar.jpg" alt="Profile" class="rounded-circle">
+            <span class="d-none d-md-block dropdown-toggle ps-2">K. Anderson</span>
+          </a><!-- End Profile Iamge Icon -->
+
+          <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow profile">
+            <li class="dropdown-header">
+              <h6>Kevin Anderson</h6>
+              <span>Web Designer</span>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li>
+              <a class="dropdown-item d-flex align-items-center" href="users-profile.html">
+                <i class="bi bi-person"></i>
+                <span>My Profile</span>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li>
+              <a class="dropdown-item d-flex align-items-center" href="users-profile.html">
+                <i class="bi bi-gear"></i>
+                <span>Account Settings</span>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li>
+              <a class="dropdown-item d-flex align-items-center" href="pages-faq.html">
+                <i class="bi bi-question-circle"></i>
+                <span>Need Help?</span>
+              </a>
+            </li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+
+            <li>
+              <a class="dropdown-item d-flex align-items-center" href="pages-login.html">
+                <i class="bi bi-box-arrow-right"></i>
+                <span>Sign Out</span>
+              </a>
+            </li>
+
+          </ul><!-- End Profile Dropdown Items -->
+        </li><!-- End Profile Nav -->
+
+      </ul>
+    </nav><!-- End Icons Navigation -->
+
+  </header><!-- End Header -->
+
+  <!-- ======= Sidebar ======= -->
+  <aside id="sidebar" class="sidebar">
+
+    <ul class="sidebar-nav" id="sidebar-nav">
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="index.html">
+          <i class="bi bi-grid"></i>
+          <span>Dashboard</span>
+        </a>
+      </li><!-- End Dashboard Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="inventory.php">
+          <i class="bi bi-box"></i>
+          <span>Inventory</span>
+        </a>
+      </li><!-- End Inventory Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="production.php">
+          <i class="bi bi-gear"></i>
+          <span>Production</span>
+        </a>
+      </li><!-- End Production Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="production_track.php">
+          <i class="bi bi-speedometer2"></i>
+          <span>Production Track</span>
+        </a>
+      </li><!-- End Production Track Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="stock.php">
+          <i class="bi bi-box-seam"></i>
+          <span>Stocks</span>
+        </a>
+      </li><!-- End Stock Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="purchase.html">
+          <i class="bi bi-cart4"></i>
+          <span>Purchase</span>
+        </a>
+      </li><!-- End Purchase Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Salary.html">
+          <i class="bi bi-currency-rupee"></i>
+          <span>Salary</span>
+        </a>
+      </li><!-- End Salary Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Employees.html">
+          <i class="bi bi-people"></i>
+          <span>Employees</span>
+        </a>
+      </li><!-- End Employees Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="PreOrder.html">
+          <i class="bi bi-cart-plus"></i>
+          <span>Orders</span>
+        </a>
+      </li><!-- End PreOrders Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Delivery.html">
+          <i class="bi bi-truck"></i>
+          <span>Delivery</span>
+        </a>
+      </li><!-- End Delivery Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link" href="Invoice.html">
+          <i class="bi bi-receipt"></i>
+          <span>Invoice</span>
+        </a>
+      </li><!-- End Invoice Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Credit.html">
+          <i class="bi bi-credit-card"></i>
+          <span>Credit</span>
+        </a>
+      </li><!-- End Credit Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="Debit.html">
+          <i class="bi bi-cash-coin"></i>
+          <span>Debit</span>
+        </a>
+      </li><!-- End Debit Nav -->
+
+      <li class="nav-item ">
+        <a class="nav-link collapsed" href="accounts.html">
+          <i class="bi bi-wallet2"></i>
+          <span>Accounts</span>
+        </a>
+      </li><!-- End Accounts Nav -->
+
+      <li class="nav-item ">
+        <a class="nav-link collapsed" href="reports.html">
+          <i class="bi bi-journal-text"></i>
+          <span>Reports</span>
+        </a>
+      </li><!-- End Reports Nav -->
+    </ul>
+
+  </aside><!-- End Sidebar-->
+
+  <main id="main" class="main">
+
+    <div class="pagetitle">
+      <h1>Invoice</h1>
+      <nav>
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active">Invoice</li>
+        </ol>
+      </nav>
+    </div><!-- End Page Title -->
+
+  <section class="section">
+    <div class="row">
+      <div class="col-lg-12">
+
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title"> Invoice</h3>
+
+            <!-- Invoice Form -->
+            <form id="invoiceForm">
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="date" class="form-label">Date</label>
+                    <input type="date" class="form-control" id="date" name="date" required>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="invoiceNumber" class="form-label">Invoice Number</label>
+                    <input type="text" class="form-control" id="invoiceNumber" name="invoiceNumber" value="INV-001" readonly>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="customerCategory" class="form-label">Customer Category</label>
+                    <select class="form-select" id="customerCategory" name="customerCategory" required>
+                      <option value="">Select Category</option>
+                      <option value="B2B">B2B</option>
+                      <option value="B2C">B2C</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" name="name" required>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="contact" class="form-label">Contact</label>
+                    <input type="text" class="form-control" id="contact" name="contact" required>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row d-none" id="gstNumberField">
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="gstNumber" class="form-label">GST Number</label>
+                    <input type="text" class="form-control" id="gstNumber" name="gstNumber">
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="address" class="form-label">Address</label>
+                    <textarea class="form-control" id="address" name="address" rows="3"></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Products Section: Allows adding multiple products dynamically -->
+              <div id="productsSection">
+                <div class="row product-row">
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label class="form-label">Product</label>
+                      <select class="form-select product-select" required>
+                        <option value="">Select Product</option>
+                        <option value="Product1" data-price="100">Product 1 - ₹100</option>
+                        <option value="Product2" data-price="200">Product 2 - ₹200</option>
+                        <option value="Product3" data-price="300">Product 3 - ₹300</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="mb-3">
+                      <label class="form-label">Amount</label>
+                      <input type="number" class="form-control amount-input" min="1" value="1" required>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="mb-3">
+                      <label class="form-label">Price</label>
+                      <input type="text" class="form-control price-input" readonly>
+                    </div>
+                  </div>
+                  <div class="col-md-1 d-flex align-items-end">
+                    <button type="button" class="btn btn-danger remove-product-btn d-none"><i class="bi bi-trash"></i></button>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-3">
+                <button type="button" class="btn btn-success" id="addProductBtn"><i class="bi bi-plus"></i> Add Product</button>
+              </div>
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="mb-3">
+                    <label for="totalAmount" class="form-label">Total Amount</label>
+                    <input type="text" class="form-control" id="totalAmount" name="totalAmount" readonly>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-center">
+                <button type="button" class="btn btn-primary" id="generateInvoice">Generate Invoice</button>
+              </div>
+            </form><!-- End Invoice Form -->
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main><!-- End #main -->
+
+<script>
+  // Show/Hide GST Number and Address fields based on Customer Category
+  document.getElementById('customerCategory').addEventListener('change', function () {
+    const gstField = document.getElementById('gstNumberField');
+    if (this.value === 'B2B') {
+      gstField.classList.remove('d-none');
+    } else {
+      gstField.classList.add('d-none');
+    }
+  });
+
+  // Helper to update price for a row
+  function updateProductRow(productRow) {
+    const productSelect = productRow.querySelector('.product-select');
+    const amountInput = productRow.querySelector('.amount-input');
+    const priceInput = productRow.querySelector('.price-input');
+    const selectedOption = productSelect.options[productSelect.selectedIndex];
+    const productPrice = selectedOption ? parseFloat(selectedOption.getAttribute('data-price')) : 0;
+    const qty = parseInt(amountInput.value) || 0;
+    priceInput.value = productPrice ? (productPrice * qty).toFixed(2) : '';
+  }
+
+  // Calculate total amount for all products
+  function calculateTotalAmount() {
+    let total = 0;
+    document.querySelectorAll('.product-row').forEach(row => {
+      const price = parseFloat(row.querySelector('.price-input').value) || 0;
+      total += price;
+    });
+    document.getElementById('totalAmount').value = total.toFixed(2);
+  }
+
+  // Attach events to a product row
+  function attachProductRowEvents(row) {
+    row.querySelector('.product-select').addEventListener('change', function () {
+      updateProductRow(row);
+      calculateTotalAmount();
+    });
+    row.querySelector('.amount-input').addEventListener('input', function () {
+      updateProductRow(row);
+      calculateTotalAmount();
+    });
+    const removeBtn = row.querySelector('.remove-product-btn');
+    if (removeBtn) {
+      removeBtn.addEventListener('click', function () {
+        row.remove();
+        calculateTotalAmount();
+        // Hide remove button if only one row left
+        if (document.querySelectorAll('#productsSection .product-row').length === 1) {
+          document.querySelector('.remove-product-btn').classList.add('d-none');
+        }
+      });
+    }
+  }
+
+  // Add new product row
+  document.getElementById('addProductBtn').addEventListener('click', function () {
+    const section = document.getElementById('productsSection');
+    const firstRow = section.querySelector('.product-row');
+    const newRow = firstRow.cloneNode(true);
+    // Reset values
+    newRow.querySelector('.product-select').selectedIndex = 0;
+    newRow.querySelector('.amount-input').value = 1;
+    newRow.querySelector('.price-input').value = '';
+    newRow.querySelector('.remove-product-btn').classList.remove('d-none');
+    section.appendChild(newRow);
+    attachProductRowEvents(newRow);
+    // Show remove button on all rows
+    document.querySelectorAll('.remove-product-btn').forEach(btn => btn.classList.remove('d-none'));
+    calculateTotalAmount();
+  });
+
+  // Attach events to initial row
+  attachProductRowEvents(document.querySelector('#productsSection .product-row'));
+
+  // Update prices on page load
+  updateProductRow(document.querySelector('#productsSection .product-row'));
+  calculateTotalAmount();
+
+  // Generate Invoice button logic
+  document.getElementById('generateInvoice').addEventListener('click', function () {
+    // Get form values
+    const date = document.getElementById('date').value;
+    const invoiceNumber = document.getElementById('invoiceNumber').value;
+    const customerCategory = document.getElementById('customerCategory').value;
+    const name = document.getElementById('name').value;
+    const contact = document.getElementById('contact').value;
+    const email = document.getElementById('email').value;
+    const gstNumber = document.getElementById('gstNumber').value || 'N/A';
+    const address = document.getElementById('address').value || 'N/A';
+    const totalAmount = document.getElementById('totalAmount').value;
+
+    // Collect products
+    let productsHtml = '<table border="1" cellpadding="5" cellspacing="0" style="width:100%;border-collapse:collapse;"><tr><th>Product</th><th>Amount</th><th>Price</th></tr>';
+    document.querySelectorAll('#productsSection .product-row').forEach(function(row) {
+      const select = row.querySelector('.product-select');
+      const amount = row.querySelector('.amount-input').value;
+      const price = row.querySelector('.price-input').value;
+      const productText = select.options[select.selectedIndex]?.text || '';
+      if (productText) {
+        productsHtml += `<tr><td>${productText}</td><td>${amount}</td><td>₹${price}</td></tr>`;
+      }
+    });
+    productsHtml += '</table>';
+
+    // Create printable content
+    const invoiceContent = `
+      <div style="max-width:700px;margin:auto;padding:24px;border:1px solid #ccc;border-radius:8px;background:#fff;">
+        <div style="text-align:center;">
+          <h1 style="margin-bottom:0;color:#2d3e50;">Skanda Plastics</h1>
+          <p style="margin:0;">No 5/239 Nekrampara Post Kotoor, Kasaragod INDIA – 671542</p>
+          <p style="margin:0;">Contact: +91 94006 30587</p>
+          <hr style="margin:20px 0;">
+        </div>
+        <div style="text-align:center;">
+          <h2 style="margin:0 0 16px 0;color:#4154f1;">INVOICE</h2>
+        </div>
+        <table style="width:100%;margin-bottom:16px;">
+          <tr>
+            <td><strong>Date:</strong> ${date}</td>
+            <td><strong>Invoice No:</strong> ${invoiceNumber}</td>
+          </tr>
+          <tr>
+            <td><strong>Customer Category:</strong> ${customerCategory}</td>
+            <td><strong>GST Number:</strong> ${gstNumber}</td>
+          </tr>
+        </table>
+        <table style="width:100%;margin-bottom:16px;">
+          <tr>
+            <td><strong>Name:</strong> ${name}</td>
+            <td><strong>Contact:</strong> ${contact}</td>
+          </tr>
+          <tr>
+            <td><strong>Email:</strong> ${email}</td>
+            <td><strong>Address:</strong> ${address}</td>
+          </tr>
+        </table>
+        <h4 style="margin-top:24px;">Products</h4>
+        ${productsHtml}
+        <div style="text-align:right;margin-top:16px;">
+          <h3 style="color:#2eca6a;">Total Amount: ₹${totalAmount}</h3>
+        </div>
+        <hr>
+        <div style="text-align:center;">
+          <p style="margin:0;">Thank you for your business!</p>
+          <p style="margin:0;">This is a computer-generated invoice and does not require a signature.</p>
+          <p style="font-size: 0.8em; color: gray; margin-top:8px;">Generated on ${new Date().toLocaleString()}</p>
+        </div>
+      </div>
+    `;
+
+    // Create a hidden printable area in the current page
+    let printArea = document.getElementById('printArea');
+    if (!printArea) {
+      printArea = document.createElement('div');
+      printArea.id = 'printArea';
+      printArea.style.display = 'none';
+      document.body.appendChild(printArea);
+    }
+    printArea.innerHTML = `
+      <div style="font-family: Arial, sans-serif; line-height: 1.6; margin: 20px;">
+        ${invoiceContent}
+      </div>
+    `;
+
+    // Print only the invoice content
+    const originalContent = document.body.innerHTML;
+    document.body.innerHTML = printArea.innerHTML;
+    window.print();
+    document.body.innerHTML = originalContent;
+    window.location.reload(); // Reload to restore event listeners and state
+  });
+</script>
+<script>
+document.getElementById('generateInvoice').addEventListener('click', function () {
+  const date = document.getElementById('date').value;
+  const invoiceNumber = document.getElementById('invoiceNumber').value;
+  const customerCategory = document.getElementById('customerCategory').value;
+  const name = document.getElementById('name').value;
+  const contact = document.getElementById('contact').value;
+  const email = document.getElementById('email').value;
+  const gstNumber = document.getElementById('gstNumber').value || 'N/A';
+  const address = document.getElementById('address').value || 'N/A';
+  const totalAmount = document.getElementById('totalAmount').value;
+
+  const productData = [];
+  document.querySelectorAll('#productsSection .product-row').forEach(row => {
+    const select = row.querySelector('.product-select');
+    const amount = row.querySelector('.amount-input').value;
+    const price = row.querySelector('.price-input').value;
+    const name = select.options[select.selectedIndex]?.text || '';
+    if (name && amount && price) {
+      productData.push({
+        name: name,
+        qty: parseInt(amount),
+        price: parseFloat(price)
+      });
+    }
+  });
+
+  // 🔄 Send to PHP
+  fetch('save_invoice.php', {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  body: new URLSearchParams({
+    date: date,
+    invoiceNumber: invoiceNumber,
+    customerCategory: customerCategory,
+    name: name,
+    contact: contact,
+    email: email,
+    gstNumber: gstNumber,
+    address: address,
+    totalAmount: totalAmount,
+    products: JSON.stringify(productData)
+  })
+})
+.then(res => res.json())
+.then(data => {
+  if (data.status === 'success') {
+    alert('Invoice saved!');
+    window.print();
+    location.reload();
+  } else {
+    alert('Error: ' + data.message);
+  }
+})
+.catch(err => {
+  console.error('AJAX error:', err);
+  alert('Server error. Check console.');
+});
+});
+</script>
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer" class="footer">
+    <div class="copyright">
+      &copy; Copyright <strong><span>Skanda Plastics</span></strong>. All Rights Reserved
+    </div>
+    <div class="credits">
+      Designed by <a href="https://kakunjesoftware.com/">Kakunje Software Pvt Ltd </a>
+    </div>
+  </footer><!-- End Footer -->
+
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/chart.js/chart.umd.js"></script>
+  <script src="assets/vendor/echarts/echarts.min.js"></script>
+  <script src="assets/vendor/quill/quill.js"></script>
+  <script src="assets/vendor/simple-datatables/simple-datatables.js"></script>
+  <script src="assets/vendor/tinymce/tinymce.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
